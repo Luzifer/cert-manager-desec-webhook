@@ -40,7 +40,7 @@ Create a secret containing the credentials
 apiVersion: v1
 kind: Secret
 metadata:
-  name: desec-io-secret
+  name: desec-token-secret
   namespace: cert-manager
 type: Opaque
 data:
@@ -71,7 +71,7 @@ spec:
             config:
               apiKeySecretRef:
                 key: token
-                name: desec-io-secret
+                name: desec-token-secret
             groupName: acme.example.com
             solverName: desec
 ```
