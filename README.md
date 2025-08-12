@@ -68,12 +68,12 @@ spec:
     solvers:
       - dns01:
           webhook:
+            groupName: desec.ahlers.me
+            solverName: desec
             config:
               apiKeySecretRef:
                 key: token
                 name: desec-io-secret
-            groupName: acme.example.com
-            solverName: desec
 ```
 
 ## Create a manual certificate
