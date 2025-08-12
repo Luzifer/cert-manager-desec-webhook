@@ -1,4 +1,6 @@
-groupName: acme.yourdomain.tld
+# The kubernetes api group under which the webhook will be exposed. There is no need to
+# modify this value unless you are facing a collision in your api services.
+groupName: desec.ahlers.me
 
 certManager:
   namespace: cert-manager
